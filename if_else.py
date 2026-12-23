@@ -11,3 +11,13 @@ if number % 2==0:
   print("Number is Even.")
 else:
   print("Number is odd.")
+
+# To know greater number
+a=int(input("Enter First Number:"))
+b=int(input("Enter Second Number:"))
+if a>b:
+  print("Larger Number is-",a)
+elif b>a:
+  print("Larger Number is-",b)
+else:
+  print("Both numbers are equal.")
