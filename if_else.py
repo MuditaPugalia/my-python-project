@@ -20,4 +20,4 @@ if a>b:
 elif b>a:
   print("Larger Number is-",b)
 else:
-  print("Both numbers are equal.")
+  print("Both numbers are equal")
